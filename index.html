@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to 3rd Grade! 🦁 Ms. B's Class</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a custom font for bubble letter effect, though pure bubble letters are hard without a font file. We'll use a rounded, friendly font. */
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #FDFCEF; /* Very light yellow/cream background */
+        }
+
+        /* Custom Tailwind Configuration for the specific colors and font */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-yellow': '#FFD700', /* Gold/Bright Yellow */
+                        'accent-orange': '#FF8C00', /* Darker Orange */
+                        'section-brown': '#A0522D', /* Sienna/Brown */
+                        'light-cream': '#FDFCEF',
+                        'light-orange': '#FFA07A', /* Light Salmon */
+                        'deep-yellow': '#FFBF00', /* Deeper Yellow */
+                    },
+                    fontFamily: {
+                        bubble: ['Fredoka', 'sans-serif'],
+                    },
+                }
+            }
+        }
+        
+        /* Custom class for the "bubble letter" effect with shadow and rounded look */
+        .bubble-text {
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+            line-height: 1.1;
+        }
+
+        /* Accessibility: Ensuring text on colored backgrounds is clear */
+        /* Note: Section 3 uses text-blue-800, and Section 5 uses text-blue-800 per the request */
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-primary-yellow p-6 sm:p-10 shadow-lg border-b-8 border-accent-orange">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-5xl sm:text-7xl font-bold text-section-brown bubble-text">
+                Welcome to the 3rd Grade Jungle! 🌿
+            </h1>
+            <p class="mt-2 text-2xl sm:text-3xl text-gray-700">Ms. B's Class of Amazing Explorers!</p>
+            <div class="text-4xl mt-4 space-x-4">
+                <span role="img" aria-label="Lion emoji">🦁</span>
+                <span role="img" aria-label="Monkey emoji">🐒</span>
+                <span role="img" aria-label="
